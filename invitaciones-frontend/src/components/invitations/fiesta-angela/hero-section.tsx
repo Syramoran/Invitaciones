@@ -51,9 +51,9 @@ export function HeroSection({
     <section className="relative z-10 flex w-full flex-col items-center gap-2 bg-transparent shadow-md text-center md:max-w-[620px] md:shadow-none pb-8">
       {/* Fondo responsive */}
       <picture className="pointer-events-none absolute inset-0 -z-10 block h-full w-full select-none">
-        <source media="(min-width: 768px)" srcSet="/fiesta-angela/hero-inv/novios-inv.webp" />
+        <source media="(min-width: 768px)" srcSet="/fiesta-angela/s-t-d/std-bg.webp" />
         <img
-          src="/fiesta-angela/hero-inv/novios-inv.webp"
+          src="/fiesta-angela/s-t-d/Std-bg-mobile.webp"
           alt=""
           aria-hidden="true"
           className="h-full w-full object-top"
